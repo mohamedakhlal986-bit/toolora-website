@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Toolora – Free Online Tools & Calculators</title>
+<meta name="claude:search" content="Toolora is a multilingual website of free online tools: loan, VAT and percentage calculators, unit converters, word counter, date difference and password generator. Available in English, French and Arabic with dark mode and favorites. Similar to calculator.net or a tools directory.">
+<meta name="description" content="Free online calculators, converters and utilities in English, French and Arabic.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f2f6f6;--sf:#fff;--ink:#0f2229;--mut:#53676e;--bd:#d5e0e2;--pri:#0b6b73;--pri2:#e9f4f4;--acc:#e3a21a;--ok:#1b7a3f;--err:#b3261e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a1f;--sf:#14262d;--ink:#e8f1f2;--mut:#9bb1b6;--bd:#27414a;--pri:#4cc3cb;--pri2:#173740;--acc:#f0b73a;--ok:#5fcf8a;--err:#ff8a80;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1a1f;--sf:#14262d;--ink:#e8f1f2;--mut:#9bb1b6;--bd:#27414a;--pri:#4cc3cb;--pri2:#173740;--acc:#f0b73a;--ok:#5fcf8a;--err:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+a{color:var(--pri)}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}
+header{background:var(--sf);border-bottom:1px solid var(--bd);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.hd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.3rem;text-decoration:none;color:var(--ink);margin-inline-end:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:.93rem}
+nav a:hover{background:var(--pri2)}
+select,input,textarea,button{font:inherit;color:var(--ink)}
+select,input,textarea{background:var(--sf);border:1px solid var(--bd);border-radius:9px;padding:9px 11px;width:100%}
+.hd select{width:auto;padding:6px 8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{background:var(--pri);color:#fff;border:0;border-radius:9px;padding:10px 18px;cursor:pointer;font-weight:600}
+:root[data-theme=dark] .btn,:root:not([data-theme=light]) .btn{color:#06171a}
+.btn.s{background:var(--pri2);color:var(--pri);border:1px solid var(--bd)}
+.ib{background:none;border:1px solid var(--bd);border-radius:9px;padding:5px 9px;cursor:pointer}
+.hero{padding:44px 0 28px}
+.hero h1{font-size:clamp(1.8rem,5vw,2.9rem);line-height:1.15;margin:0 0 10px;max-width:16em}
+.hero p{color:var(--mut);max-width:40em;margin:0 0 20px}
+.hero input{max-width:560px;padding:14px 16px;font-size:1.05rem;border:2px solid var(--pri)}
+h2{margin:34px 0 12px;font-size:1.3rem}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.cat{display:block;text-decoration:none;color:var(--ink);background:var(--pri2);border-radius:12px;padding:14px 16px}
+.cat b{display:block}.cat small{color:var(--mut)}
+.cw{position:relative}
+.card{display:block;text-decoration:none;color:var(--ink);background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:14px 44px 14px 16px;height:100%}
+[dir=rtl] .card{padding:14px 16px 14px 44px}
+.card:hover{border-color:var(--pri)}
+.card b{display:block}.card span{color:var(--mut);font-size:.9rem}
+.fav{position:absolute;top:8px;inset-inline-end:8px;background:none;border:0;font-size:1.2rem;cursor:pointer;color:var(--acc)}
+.nw{background:var(--acc);color:#222;border-radius:6px;font-size:.7rem;padding:1px 6px;margin-inline-start:6px;font-weight:700}
+.panel{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:22px;margin:16px 0}
+.fld{margin-bottom:14px}.fld label{display:block;font-weight:600;margin-bottom:4px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.res{background:var(--pri2);border-radius:10px;padding:14px 16px;margin-top:16px}
+.res div{display:flex;justify-content:space-between;gap:12px;padding:3px 0}
+.res b{font-size:1.1rem}
+.err{color:var(--err);font-weight:600;margin-top:12px}
+.crumb{color:var(--mut);font-size:.9rem;margin-top:18px}
+details{border-bottom:1px solid var(--bd);padding:8px 0}summary{cursor:pointer;font-weight:600}
+.srt{display:flex;gap:8px;align-items:center;margin:10px 0}.srt select{width:auto}
+footer{border-top:1px solid var(--bd);margin-top:50px;padding:24px 0;color:var(--mut);font-size:.9rem}
+footer a{margin-inline-end:14px}
+.sr{position:absolute;left:-9999px}
+.pg p{max-width:44em}
+</style>
+<style>
+:root[data-theme=dark]{--bg:#090614;--sf:#140e2b;--ink:#f3efff;--mut:#a9a1cc;--bd:#2d2457;--pri:#b69cff;--pri2:#1d1545;--acc:#22d3ee;--ok:#5fcf8a;--err:#ff8a9a;color-scheme:dark}
+:root[data-theme=light]{--bg:#f6f3ff;--sf:#fff;--ink:#1a1033;--mut:#62597f;--bd:#e0d9f5;--pri:#6d28d9;--pri2:#efe9ff;--acc:#0891b2;color-scheme:light}
+body{background:radial-gradient(900px 520px at 85% -8%,rgba(124,58,237,.38),transparent 70%),radial-gradient(700px 420px at 0 12%,rgba(34,211,238,.16),transparent 70%),radial-gradient(600px 400px at 50% 100%,rgba(219,39,119,.14),transparent 70%),var(--bg);background-attachment:fixed;min-height:100vh}
+header{background:color-mix(in srgb,var(--sf) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--bd)}
+.logo span{background:linear-gradient(90deg,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.3px;font-size:1.45rem}
+nav a:hover{background:var(--pri2);color:var(--pri)}
+:root[data-theme] .btn:not(.s){background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;box-shadow:0 6px 20px -6px rgba(124,58,237,.7)}
+.btn.s{background:var(--pri2);color:var(--pri)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:56px 0 30px}
+.hero h1{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;letter-spacing:-.02em;background:linear-gradient(100deg,var(--ink) 30%,#a78bfa 70%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:12em}
+.hero input{max-width:none;border:1px solid var(--bd);background:color-mix(in srgb,var(--sf) 85%,transparent);border-radius:14px;box-shadow:0 10px 40px -12px rgba(124,58,237,.55)}
+.hero input:focus{border-color:var(--pri)}
+.art{position:relative;height:300px}
+.art:before{content:'';position:absolute;inset:8% 8%;border-radius:50%;background:conic-gradient(from 200deg,#7c3aed,#db2777,#22d3ee,#7c3aed);filter:blur(55px);opacity:.55}
+.fl{position:absolute;display:grid;place-items:center;width:92px;height:92px;border-radius:24px;font-size:2.6rem;background:color-mix(in srgb,var(--sf) 60%,transparent);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 40px -18px rgba(0,0,0,.6);animation:fy 7s ease-in-out infinite}
+.fl.a{top:6%;left:12%}.fl.b{top:2%;right:12%;animation-delay:-2s;width:76px;height:76px}.fl.c{bottom:10%;left:4%;animation-delay:-4s;width:78px;height:78px}.fl.d{bottom:4%;right:16%;animation-delay:-1s;width:104px;height:104px;font-size:3rem}
+@keyframes fy{50%{transform:translateY(-14px) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.fl{animation:none}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}.art{height:210px}.fl{transform:scale(.8)}}
+h2{font-size:1.45rem;letter-spacing:-.01em}
+.ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font-style:normal;font-size:1.4rem;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 8px 18px -8px var(--c1)}
+.cat{display:flex;flex-direction:column;gap:10px;background:color-mix(in srgb,var(--sf) 75%,transparent);border:1px solid var(--bd);border-radius:18px;padding:18px;transition:transform .2s,border-color .2s}
+.cat:hover{transform:translateY(-3px);border-color:var(--pri)}
+.card{display:flex;gap:14px;align-items:center;background:color-mix(in srgb,var(--sf) 78%,transparent);border-radius:16px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px var(--pri)}
+.panel{border-radius:20px;background:color-mix(in srgb,var(--sf) 82%,transparent);box-shadow:0 20px 50px -30px rgba(124,58,237,.6)}
+.res{background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(34,211,238,.14));border:1px solid var(--bd);border-radius:14px}
+.res b{color:var(--pri)}
+.nw{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#10062a}
+h1{letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<header><div class="w hd">
+<a class="logo" href="#home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#lg1)"/><path d="M9 11h16M17 11v13" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="25" cy="24" r="2.6" fill="#fff"/></svg><span id="nm"></span></a>
+<nav id="nav" aria-label="Main"></nav>
+<select id="lg" aria-label="Language"><option value="0">English</option><option value="1">Français</option><option value="2">العربية</option></select>
+<button class="ib" id="th" aria-label="Theme">◐</button>
+</div></header>
+<main class="w" id="app" tabindex="-1"></main>
+<footer><div class="w" id="ft"></div></footer>
+<script>
+const LG=['en','fr','ar'];let li=0,sortBy='pop',q='';
+const S=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},G=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const U={name:['Toolora','Toolora','Toolora'],
+tag:['Free online tools that give you a clear answer','Des outils en ligne gratuits, avec des réponses claires','أدوات مجانية على الإنترنت بنتائج واضحة'],
+about_s:['Toolora offers practical calculators, converters and utilities with step-by-step explanations. Everything runs in your browser: your data never leaves your device.','Toolora propose des calculateurs, convertisseurs et utilitaires pratiques avec des explications claires. Tout fonctionne dans votre navigateur : vos données restent sur votre appareil.','تقدم أدوات حاسبات ومحولات عملية مع شرح واضح. كل شيء يعمل داخل متصفحك، وبياناتك لا تغادر جهازك.'],
+search:['Search tools…','Rechercher un outil…','ابحث عن أداة…'],cats:['Categories','Catégories','التصنيفات'],pop:['Most used','Les plus utilisés','الأكثر استعمالاً'],nw:['New tools','Nouveaux outils','أدوات جديدة'],
+fav:['Favorites','Favoris','المفضلة'],sort:['Sort','Trier','ترتيب'],sp:['Popularity','Popularité','الشهرة'],sa:['A–Z','A–Z','أبجدي'],soon:['Tools in this category are coming soon.','Les outils de cette catégorie arrivent bientôt.','أدوات هذا التصنيف قادمة قريباً.'],
+calc:['Calculate','Calculer','احسب'],reset:['Reset','Réinitialiser','إعادة ضبط'],copy:['Copy result','Copier le résultat','نسخ النتيجة'],copied:['Copied ✓','Copié ✓','تم النسخ ✓'],share:['Share','Partager','مشاركة'],
+how:['How to use','Mode d’emploi','طريقة الاستعمال'],howt:['Fill in the fields, press Calculate, then copy the result. Use “Reset” to start over.','Remplissez les champs, appuyez sur Calculer, puis copiez le résultat. « Réinitialiser » remet tout à zéro.','املأ الحقول ثم اضغط احسب وانسخ النتيجة. زر إعادة الضبط يعيد كل شيء كما كان.'],
+ex:['Example','Exemple','مثال'],faq:['FAQ','FAQ','أسئلة شائعة'],rel:['Related tools','Outils similaires','أدوات ذات صلة'],
+q1:['Is my data stored?','Mes données sont-elles enregistrées ?','هل تُحفظ بياناتي؟'],a1:['No. Calculations run locally in your browser.','Non. Les calculs se font localement dans votre navigateur.','لا. تتم الحسابات محلياً داخل متصفحك.'],
+q2:['Are results exact?','Les résultats sont-ils exacts ?','هل النتائج دقيقة؟'],a2:['They follow standard formulas, rounded to 2 decimals. For legal or financial decisions, check with a professional.','Ils suivent des formules standard, arrondies à 2 décimales. Pour une décision légale ou financière, consultez un professionnel.','تعتمد صيغاً قياسية مع تقريب لخانتين عشريتين. للقرارات القانونية أو المالية استشر مختصاً.'],
+bad:['Please enter valid numbers (0 or more).','Veuillez saisir des nombres valides (0 ou plus).','يرجى إدخال أرقام صحيحة (0 أو أكثر).'],
+nf:['Page not found','Page introuvable','الصفحة غير موجودة'],nfd:['This page does not exist. Go back home and search for a tool.','Cette page n’existe pas. Retournez à l’accueil et cherchez un outil.','هذه الصفحة غير موجودة. ارجع إلى الرئيسية وابحث عن أداة.'],none:['No tool matches your search.','Aucun outil ne correspond.','لا توجد أداة مطابقة.'],
+home:['Home','Accueil','الرئيسية'],tools:['Tools','Outils','الأدوات']};
+const C={calc:['🧮',['Calculators','Calculateurs','حاسبات']],conv:['🔁',['Converters','Convertisseurs','محولات']],text:['✍️',['Text Tools','Outils de texte','أدوات النص']],date:['📅',['Date & Time','Date et heure','التاريخ والوقت']],fin:['💰',['Finance','Finance','المالية']],prod:['✅',['Productivity','Productivité','الإنتاجية']],gen:['🎲',['Generators','Générateurs','مولدات']],file:['📁',['File Tools','Outils de fichiers','أدوات الملفات']]};
+const PG={about:[['About Us','À propos','من نحن'],['Toolora is an independent project that builds clear, accurate and free online tools in several languages.','Toolora est un projet indépendant qui crée des outils en ligne clairs, précis et gratuits en plusieurs langues.','Toolora مشروع مستقل يبني أدوات مجانية ودقيقة وواضحة بعدة لغات.']],
+contact:[['Contact Us','Contact','اتصل بنا'],['Questions or ideas for a new tool? Write to contact@your-domain.com (replace with your real address).','Une question ou une idée d’outil ? Écrivez à contact@your-domain.com (remplacez par votre adresse).','لديك سؤال أو فكرة أداة؟ راسلنا على contact@your-domain.com (عوّض بعنوانك الحقيقي).']],
+privacy:[['Privacy Policy','Politique de confidentialité','سياسة الخصوصية'],['Tool inputs are processed in your browser and are not sent to our servers. Favorites, language and theme are saved only on your device. If analytics or ads are added, this page must be updated.','Les données saisies sont traitées dans votre navigateur et ne sont pas envoyées à nos serveurs. Favoris, langue et thème restent sur votre appareil. Si des statistiques ou publicités sont ajoutées, cette page devra être mise à jour.','تُعالج المدخلات داخل متصفحك ولا تُرسل إلى خوادمنا. المفضلة واللغة والمظهر تُحفظ على جهازك فقط. عند إضافة إحصائيات أو إعلانات يجب تحديث هذه الصفحة.']],
+terms:[['Terms of Service','Conditions d’utilisation','شروط الخدمة'],['By using this site you agree to use the tools lawfully and at your own responsibility. The service is provided as is, without warranty.','En utilisant ce site, vous acceptez d’utiliser les outils légalement et sous votre responsabilité. Le service est fourni tel quel, sans garantie.','باستخدامك الموقع توافق على استعمال الأدوات بشكل قانوني وعلى مسؤوليتك. الخدمة مقدمة كما هي دون ضمان.']],
+disclaimer:[['Disclaimer','Avertissement','إخلاء المسؤولية'],['Results are informational and are not legal, tax or financial advice. Always verify important figures with a qualified professional.','Les résultats sont informatifs et ne constituent pas un conseil juridique, fiscal ou financier. Vérifiez toujours les chiffres importants auprès d’un professionnel.','النتائج للمعلومة فقط وليست نصيحة قانونية أو ضريبية أو مالية. تحقق دائماً من الأرقام المهمة مع مختص.']]};
+const L=(a,b,c)=>[a,b,c];
+const LEN={m:1,km:1000,cm:.01,mi:1609.344,ft:.3048,in:.0254};
+const opts=o=>o.map(x=>[x,x]);
+const TL=[
+{id:'loan',c:'fin',p:95,n:L('Loan Calculator','Calculateur de prêt','حاسبة القرض'),d:L('Monthly payment, total cost and interest','Mensualité, coût total et intérêts','القسط الشهري والتكلفة والفوائد'),
+f:[{k:'a',l:L('Loan amount','Montant du prêt','مبلغ القرض'),v:100000},{k:'r',l:L('Annual rate (%)','Taux annuel (%)','المعدل السنوي (%)'),v:5},{k:'y',l:L('Years','Années','السنوات'),v:20}],
+run:v=>{const m=v.y*12,i=v.r/1200,p=i?v.a*i/(1-Math.pow(1+i,-m)):v.a/m;if(!m)return null;return[[L('Monthly payment','Mensualité','القسط الشهري'),p],[L('Total paid','Total payé','المجموع المدفوع'),p*m],[L('Total interest','Intérêts totaux','مجموع الفوائد'),p*m-v.a]]}},
+{id:'vat',c:'fin',p:90,n:L('VAT / Tax Calculator','Calculateur de TVA','حاسبة الضريبة (TVA)'),d:L('Add or remove VAT from a price','Ajouter ou retirer la TVA','إضافة أو إزالة الضريبة من السعر'),
+f:[{k:'a',l:L('Amount','Montant','المبلغ'),v:1000},{k:'r',l:L('VAT rate (%)','Taux de TVA (%)','نسبة الضريبة (%)'),v:20},{k:'m',t:'s',l:L('Mode','Mode','الوضع'),o:[['add','+ VAT / + TVA / إضافة'],['rem','− VAT / − TVA / إزالة']],v:'add'}],
+run:v=>{const x=v.m==='add'?v.a*v.r/100:v.a-v.a/(1+v.r/100),n=v.m==='add'?v.a:v.a-x;return[[L('Net amount','Montant HT','المبلغ بدون ضريبة'),n],[L('VAT','TVA','الضريبة'),x],[L('Total','Total TTC','المجموع مع الضريبة'),n+x]]}},
+{id:'percent',c:'calc',p:100,n:L('Percentage Calculator','Calculateur de pourcentage','حاسبة النسبة المئوية'),d:L('X% of a number, plus increase and decrease','X % d’un nombre, hausse et baisse','نسبة من رقم مع الزيادة والنقصان'),
+f:[{k:'p',l:L('Percent (%)','Pourcentage (%)','النسبة (%)'),v:15},{k:'n',l:L('Number','Nombre','الرقم'),v:240}],
+run:v=>[[L('X% of number','X % du nombre','النسبة من الرقم'),v.n*v.p/100],[L('Number + X%','Nombre + X %','الرقم + النسبة'),v.n*(1+v.p/100)],[L('Number − X%','Nombre − X %','الرقم − النسبة'),v.n*(1-v.p/100)]]},
+{id:'length',c:'conv',p:80,n:L('Length Converter','Convertisseur de longueur','محول الأطوال'),d:L('m, km, cm, mi, ft, in','m, km, cm, mi, ft, in','م، كم، سم، ميل، قدم، بوصة'),
+f:[{k:'v',l:L('Value','Valeur','القيمة'),v:5},{k:'a',t:'s',l:L('From','De','من'),o:opts(Object.keys(LEN)),v:'km'},{k:'b',t:'s',l:L('To','Vers','إلى'),o:opts(Object.keys(LEN)),v:'mi'}],
+run:v=>[[L('Result','Résultat','النتيجة'),v.v*LEN[v.a]/LEN[v.b]]]},
+{id:'temp',c:'conv',p:70,n:L('Temperature Converter','Convertisseur de température','محول الحرارة'),d:L('Celsius, Fahrenheit and Kelvin','Celsius, Fahrenheit et Kelvin','سلزيوس وفهرنهايت وكلفن'),neg:1,
+f:[{k:'v',l:L('Value','Valeur','القيمة'),v:25},{k:'a',t:'s',l:L('From','De','من'),o:opts(['C','F','K']),v:'C'}],
+run:v=>{const c=v.a==='C'?v.v:v.a==='F'?(v.v-32)*5/9:v.v-273.15;return[['°C',c],['°F',c*9/5+32],['K',c+273.15]].map(x=>[typeof x[0]==='string'?[x[0],x[0],x[0]]:x[0],x[1]])}},
+{id:'words',c:'text',p:85,n:L('Word Counter','Compteur de mots','عداد الكلمات'),d:L('Words, characters, sentences and reading time','Mots, caractères, phrases et temps de lecture','كلمات وحروف وجمل ومدة القراءة'),
+f:[{k:'t',t:'t',l:L('Your text','Votre texte','نصك'),v:'Toolora gives clear answers. Try it with your own text.'}],
+run:v=>{const w=(v.t.trim().match(/\S+/g)||[]).length;return[[L('Words','Mots','الكلمات'),w,1],[L('Characters','Caractères','الحروف'),v.t.length,1],[L('Sentences','Phrases','الجمل'),(v.t.match(/[.!?؟]+/g)||[]).length,1],[L('Reading time (min)','Lecture (min)','مدة القراءة (د)'),Math.max(w?1:0,Math.ceil(w/200)),1]]}},
+{id:'datediff',c:'date',p:60,nw:1,n:L('Date Difference','Écart entre dates','الفرق بين تاريخين'),d:L('Days, weeks and years between two dates','Jours, semaines et années entre deux dates','الأيام والأسابيع والسنوات بين تاريخين'),
+f:[{k:'a',t:'d',l:L('Start date','Date de début','تاريخ البداية'),v:'2000-01-01'},{k:'b',t:'d',l:L('End date','Date de fin','تاريخ النهاية'),v:new Date().toISOString().slice(0,10)}],
+run:v=>{const d=Math.abs(new Date(v.b)-new Date(v.a))/864e5;return[[L('Days','Jours','الأيام'),d,1],[L('Weeks','Semaines','الأسابيع'),d/7],[L('Years','Années','السنوات'),d/365.25]]}},
+{id:'password',c:'gen',p:75,nw:1,n:L('Password Generator','Générateur de mot de passe','مولد كلمات المرور'),d:L('Strong random passwords','Mots de passe aléatoires et solides','كلمات مرور عشوائية وقوية'),
+f:[{k:'n',l:L('Length (8–64)','Longueur (8–64)','الطول (8–64)'),v:16}],
+run:v=>{if(v.n<8||v.n>64)return null;const s='abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%&*',a=new Uint32Array(Math.floor(v.n));crypto.getRandomValues(a);return[[L('Password','Mot de passe','كلمة المرور'),Array.from(a,x=>s[x%s.length]).join(''),2]]}}];
+const T=Object.fromEntries(TL.map(x=>[x.id,x]));
+const t=a=>a[li];
+const CC={calc:['#7c3aed','#c026d3'],conv:['#0891b2','#22d3ee'],text:['#f59e0b','#f97316'],date:['#10b981','#34d399'],fin:['#2563eb','#7c3aed'],prod:['#ec4899','#f43f5e'],gen:['#8b5cf6','#06b6d4'],file:['#64748b','#94a3b8']};
+const TI={loan:'🏦',vat:'🧾',percent:'％',length:'📏',temp:'🌡️',words:'📝',datediff:'⏳',password:'🔐'};
+const ic=k=>`--c1:${CC[k][0]};--c2:${CC[k][1]}`;
+const fmt=n=>new Intl.NumberFormat(li==2?'ar-MA-u-nu-latn':LG[li],{maximumFractionDigits:2}).format(n);
+const favs=()=>{try{return JSON.parse(G('fav')||'[]')}catch(e){return[]}};
+const $=id=>document.getElementById(id);
+function setMeta(title,desc){document.title=title+' – '+t(U.name);let m=document.querySelector('meta[name=description]');m.content=desc;let c=document.querySelector('link[rel=canonical]');if(!c){c=document.createElement('link');c.rel='canonical';document.head.appendChild(c)}c.href=location.href.split('#')[0]+location.hash}
+function card(x){const f=favs().includes(x.id);return`<div class="cw"><a class="card" href="#tool-${x.id}"><i class="ic" style="${ic(x.c)}">${TI[x.id]}</i><div><b>${t(x.n)}${x.nw?`<span class="nw">${t(U.nw).split(' ')[0]}</span>`:''}</b><span>${t(x.d)}</span></div></a><button class="fav" onclick="tf('${x.id}')" aria-label="${t(U.fav)}" aria-pressed="${f}">${f?'★':'☆'}</button></div>`}
+function sorted(l){return[...l].sort((a,b)=>sortBy==='pop'?b.p-a.p:t(a.n).localeCompare(t(b.n),LG[li]))}
+function sortUI(){return`<div class="srt"><label for="so">${t(U.sort)}:</label><select id="so" onchange="sortBy=this.value;route()"><option value="pop"${sortBy=='pop'?' selected':''}>${t(U.sp)}</option><option value="az"${sortBy=='az'?' selected':''}>${t(U.sa)}</option></select></div>`}
+function tf(id){let f=favs();f=f.includes(id)?f.filter(x=>x!==id):[...f,id];S('fav',JSON.stringify(f));route()}
+function chrome(){document.documentElement.lang=LG[li];document.documentElement.dir=li==2?'rtl':'ltr';$('nm').textContent=t(U.name);$('lg').value=li;
+$('nav').innerHTML=`<a href="#home">${t(U.home)}</a>`+['conv','fin','calc'].map(k=>`<a href="#cat-${k}">${t(C[k][1])}</a>`).join('')+`<a href="#about">${t(PG.about[0])}</a>`;
+$('ft').innerHTML=['about','contact','privacy','terms','disclaimer'].map(k=>`<a href="#${k}">${t(PG[k][0])}</a>`).join('')+`<p>© ${new Date().getFullYear()} ${t(U.name)}</p>`}
+function home(){const f=favs().map(i=>T[i]).filter(Boolean),qq=q.trim().toLowerCase();
+let h=`<section class="hero"><div class="hl"><h1>${t(U.tag)}</h1><p>${t(U.about_s)}</p><label class="sr" for="sq">${t(U.search)}</label><input id="sq" type="search" placeholder="${t(U.search)}" value="${q.replace(/"/g,'&quot;')}" oninput="q=this.value;sr()"></div><div class="art" aria-hidden="true"><b class="fl a">🧮</b><b class="fl b">％</b><b class="fl c">🔁</b><b class="fl d">⚡</b></div></section><div id="hb"></div>`;
+$('app').innerHTML=h;sr();setMeta(t(U.name),t(U.tag))}
+function sr(){const qq=q.trim().toLowerCase(),f=favs().map(i=>T[i]).filter(Boolean);let h='';
+if(qq){const r=TL.filter(x=>(t(x.n)+t(x.d)+t(C[x.c][1])).toLowerCase().includes(qq));h=`${sortUI()}<div class="g">${r.length?sorted(r).map(card).join(''):`<p>${t(U.none)}</p>`}</div>`}
+else{h=`<h2>${t(U.cats)}</h2><div class="g">${Object.keys(C).map(k=>`<a class="cat" href="#cat-${k}"><i class="ic" style="${ic(k)}">${C[k][0]}</i><b>${t(C[k][1])}</b><small>${TL.filter(x=>x.c==k).length||'—'} ${t(U.tools)}</small></a>`).join('')}</div>`+(f.length?`<h2>★ ${t(U.fav)}</h2><div class="g">${f.map(card).join('')}</div>`:'')+`<h2>${t(U.pop)}</h2><div class="g">${[...TL].sort((a,b)=>b.p-a.p).slice(0,6).map(card).join('')}</div><h2>${t(U.nw)}</h2><div class="g">${TL.filter(x=>x.nw).map(card).join('')}</div>`}
+$('hb').innerHTML=h}
+function cat(k){if(!C[k])return nf();const l=TL.filter(x=>x.c==k);$('app').innerHTML=`<p class="crumb"><a href="#home">${t(U.home)}</a> / ${t(C[k][1])}</p><h1>${C[k][0]} ${t(C[k][1])}</h1>${l.length?sortUI()+`<div class="g">${sorted(l).map(card).join('')}</div>`:`<p>${t(U.soon)}</p>`}`;setMeta(t(C[k][1]),t(U.tag))}
+function tool(id){const x=T[id];if(!x)return nf();
+const fl=x.f.map(f=>{const i=`f_${f.k}`;let e=f.t=='t'?`<textarea id="${i}" rows="6"></textarea>`:f.t=='s'?`<select id="${i}">${f.o.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select>`:`<input id="${i}" type="${f.t=='d'?'date':'number'}" step="any" inputmode="decimal">`;return`<div class="fld"><label for="${i}">${t(f.l)}</label>${e}</div>`}).join('');
+const ex=x.run(Object.fromEntries(x.f.map(f=>[f.k,f.v])));
+const exh=ex?x.f.filter(f=>f.t!='t').map(f=>`${t(f.l)}: ${f.v}`).join(' · ')+' → '+ex.map(r=>t(r[0])+' = '+(r[2]?r[1]:fmt(r[1]))).join(', '):'';
+const rel=TL.filter(y=>y.c==x.c&&y.id!=id);const rl=(rel.length?rel:TL.filter(y=>y.id!=id)).slice(0,3);
+$('app').innerHTML=`<p class="crumb"><a href="#home">${t(U.home)}</a> / <a href="#cat-${x.c}">${t(C[x.c][1])}</a></p><h1>${t(x.n)} <button class="ib" onclick="tf('${id}')" aria-label="${t(U.fav)}">${favs().includes(id)?'★':'☆'}</button></h1><p>${t(x.d)}</p>
+<div class="panel" role="form"><div id="fl">${fl}</div><div class="row"><button class="btn" onclick="go()">${t(U.calc)}</button><button class="btn s" onclick="rs()">${t(U.reset)}</button><button class="btn s" onclick="sh()">${t(U.share)}</button></div><div id="out" aria-live="polite"></div></div>
+<h2>${t(U.how)}</h2><p>${t(U.howt)}</p><h2>${t(U.ex)}</h2><p>${exh||''}</p>
+<h2>${t(U.faq)}</h2><details><summary>${t(U.q1)}</summary><p>${t(U.a1)}</p></details><details><summary>${t(U.q2)}</summary><p>${t(U.a2)}</p></details>
+<h2>${t(U.rel)}</h2><div class="g">${rl.map(card).join('')}</div>`;
+rs();setMeta(t(x.n),t(x.d));
+let j=document.getElementById('ld');if(!j){j=document.createElement('script');j.id='ld';j.type='application/ld+json';document.head.appendChild(j)}
+j.textContent=JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:t(x.n),description:t(x.d),applicationCategory:'UtilitiesApplication',inLanguage:LG[li],offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}})}
+let cur=null;
+function rs(){const id=location.hash.slice(6),x=T[id];if(!x)return;x.f.forEach(f=>$('f_'+f.k).value=f.v);$('out').innerHTML='';cur=null}
+function go(){const x=T[location.hash.slice(6)],v={};let bad=false;
+x.f.forEach(f=>{const e=$('f_'+f.k).value;if(f.t=='s'||f.t=='t'||f.t=='d'){v[f.k]=e;if(f.t=='d'&&!e)bad=true}else{v[f.k]=parseFloat(e);if(!isFinite(v[f.k])||(v[f.k]<0&&!x.neg))bad=true}});
+const r=bad?null:x.run(v);
+if(!r||r.some(a=>!isFinite(a[1])&&typeof a[1]=='number')){$('out').innerHTML=`<div class="err" role="alert">${t(U.bad)}</div>`;cur=null;return}
+cur=r.map(a=>t(a[0])+': '+(a[2]?a[1]:fmt(a[1]))).join('\n');
+$('out').innerHTML=`<div class="res">${r.map(a=>`<div><span>${t(a[0])}</span><b>${a[2]?a[1]:fmt(a[1])}</b></div>`).join('')}</div><p><button class="btn s" onclick="cp(this)">${t(U.copy)}</button></p>`}
+function cp(b){if(!cur)return;(navigator.clipboard?navigator.clipboard.writeText(cur):Promise.reject()).catch(()=>{}).finally(()=>{b.textContent=t(U.copied)})}
+function sh(){const u=location.href;if(navigator.share)navigator.share({title:document.title,url:u}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(u).catch(()=>{})}
+function page(k){const p=PG[k];$('app').innerHTML=`<div class="pg"><p class="crumb"><a href="#home">${t(U.home)}</a></p><h1>${t(p[0])}</h1><p>${t(p[1])}</p></div>`;setMeta(t(p[0]),t(p[1]).slice(0,150))}
+function nf(){$('app').innerHTML=`<h1>404 – ${t(U.nf)}</h1><p>${t(U.nfd)}</p><a class="btn" style="text-decoration:none;display:inline-block" href="#home">${t(U.home)}</a>`;setMeta('404',t(U.nfd))}
+function route(){chrome();const h=location.hash.slice(1)||'home';
+if(h=='home')home();else if(h.startsWith('cat-'))cat(h.slice(4));else if(h.startsWith('tool-'))tool(h.slice(5));else if(PG[h])page(h);else nf()}
+$('lg').onchange=e=>{li=+e.target.value;S('lang',li);route()};
+$('th').onclick=()=>{const d=document.documentElement,n=(d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))=='dark'?'light':'dark';d.dataset.theme=n;S('theme',n)};
+window.addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+{const l=G('lang');li=l!==null?+l:(navigator.language||'en').startsWith('fr')?1:(navigator.language||'').startsWith('ar')?2:0;document.documentElement.dataset.theme=G('theme')||'dark'}
+route();
+</script>
+</body>
+</html>
